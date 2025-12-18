@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Tasks</title>
+</head>
+<body>
+
+    <!-- 1. Add Two Numbers -->
+    <h1>1. Add Two Numbers</h1>
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+    <button onclick="addNumbers()">Add</button>
+    <p id="result1"></p>
+
+    <hr>
+
+    <!-- 2. Check Positive/Negative/Zero -->
+    <h1>2. Check Positive, Negative, or Zero</h1>
+    <input type="number" id="numberInput" placeholder="Enter a number">
+    <button onclick="checkNumber()">Check</button>
+    <p id="result2"></p>
+
+    <hr>
+
+    <!-- 3. Print Numbers 1 to 10 -->
+    <h1>3. Print Numbers 1 to 10</h1>
+    <button onclick="printNumbers()">Print Numbers</button>
+    <p id="output3"></p>
+
+    <hr>
+
+    <!-- 4. Countdown from 5 to 1 -->
+    <h1>4. Countdown from 5 to 1</h1>
+    <button onclick="countDown()">Start Countdown</button>
+    <p id="output4"></p>
+
+    <hr>
+
+    <!-- 5. Car Object -->
+    <h1>5. Car Object</h1>
+    <button onclick="showCarDetails()">Show Car Details</button>
+    <p id="carOutput"></p>
+
+    <hr>
+
+    <!-- 6. Fruits Array -->
+    <h1>6. Add/Remove Fruits</h1>
+    <button onclick="addFruit()">Add Fruit</button>
+    <button onclick="removeFruit()">Remove Fruit</button>
+    <pre id="output5"></pre>
+
+    <hr>
+
+    <!-- 7. Check Prime Number -->
+    <h1>7. Check Prime Number</h1>
+    <input type="number" id="primeNum" placeholder="Enter a number">
+    <button onclick="checkPrime()">Check</button>
+    <p id="result6"></p>
+
+    <hr>
+
+    <!-- 8. Factorial -->
+    <h1>8. Factorial Calculator</h1>
+    <input type="number" id="factorialNum" placeholder="Enter a number">
+    <button onclick="calculateFactorial()">Calculate</button>
+    <p id="result7"></p>
+    <hr>
+
+    <!-- 9.Create a function that returns the largest number in an array. -->
+     <h1>9.Create a function that returns the largest number in an array.</h1>
+     <h2>Find Largest Number in an Array</h2>
+    <button onclick="findLargest()">Find Largest</button>
+   <p id="output9"></p>
+   <hr>
+
+   <!-- 10.Create a nested object, and access inner values. -->
+    <h1>10.Create a nested object, and access inner values.</h1>
+    <h2>Nested Object Example</h2>
+    <button onclick="showNestedObject()">Show Details</button>
+    <p id="output10"></p>
+    <hr>
+    <!-- 11.Use switch to display the day of the week based on a number (1–7). -->
+     <h1>11.Use switch to display the day of the week based on a number (1–7).</h1>
+     <h2>Enter a number (1-7) to get the day of the week</h2>
+    <input type="number" id="dayNumber" placeholder="Enter number 1-7">
+    <button onclick="showDay()">Show Day</button>
+
+    <p id="output11"></p>
+    <hr>
+    <!-- 12.Use Math.random() to simulate a dice roll (1 to 6). -->
+     <h1>12.Use Math.random() to simulate a dice roll (1 to 6).</h1>
+      <h2>Dice Roll Simulator</h2>
+    <button onclick="rollDice()">Roll Dice</button>
+    <p id="diceOutput"></p>
+    <hr>
+    <!-- 13.Create a function that reverses a string and prints it. -->
+     <h1>13.Create a function that reverses a string and prints it.</h1>
+     <h2>Reverse a String</h2>
+    <input type="text" id="inputString" placeholder="Enter a string">
+    <button onclick="reverseString()">Reverse</button>
+    <p id="output13"></p>
+
+    <!-- 14.Use increment (++) and decrement (--) operators on a variable. -->
+     <h1>14.Use increment (++) and decrement (--) operators on a variable.</h1>
+      <h2>Increment and Decrement Example</h2>
+    <p>Current Value: <span id="counter">0</span></p>
+    <button onclick="increment()">Increment (+1)</button>
+    <button onclick="decrement()">Decrement (-1)</button>
+    <hr>
+
+    <!-- 15.Write a program to swap two numbers using a third variable. -->
+     <h1>15.Write a program to swap two numbers using a third variable.</h1>
+     <h2>Swap Two Numbers Using a Third Variable</h2>
+    <input type="number" id="numA" placeholder="Enter first number">
+    <input type="number" id="numB" placeholder="Enter second number">
+    <button onclick="swapNumbers()">Swap</button>
+    <p id="output15"></p>
+    <!-- 16.Write a program to find the largest of 3 numbers using logical operators. -->
+     <h1>16.Write a program to find the largest of 3 numbers using logical operators.</h1>
+     <input type="number" id="num16_1" placeholder="Enter first number">
+     <input type="number" id="num16_2" placeholder="Enter second number">
+     <input type="number" id="num16_3" placeholder="Enter third number">
+     <button onclick="findLargest16()">Find Largest</button>
+     <p id="output16"></p>
+     <hr>
+
+     <!-- 17.Create a calculator that supports +, -, *, /, and % operators using if-else. -->
+     <!-- Task 17 -->
+      <h1>17.Create a calculator that supports +, -, *, /, and % operators using if-else.</h1>
+<input type="number" id="nnum1" placeholder="Enter first number">
+<input type="number" id="nnum2" placeholder="Enter second number">
+
+<select id="calcOperator">
+    <option value="+">+</option>
+    <option value="-">-</option>
+    <option value="*">*</option>
+    <option value="/">/</option>
+    <option value="%">%</option>
+</select>
+
+<button onclick="calculate()">Calculate</button>
+<p id="calcResult"></p><hr>
+
+<!-- task 18 -->
+ <h1>18.Check whether a number is even or odd using modulus operator.</h1>
+ <!-- <h1>18. Check Even or Odd</h1> -->
+    <input type="number" id="evenOddNum" placeholder="Enter a number">
+    <button onclick="checkEvenOdd()">Check</button>
+    <p id="evenOddResult"></p><hr>
+
+    <!-- 19.Use ternary operator to check if age >= 18 (Eligible for vote). -->
+     <h1>19.Use ternary operator to check if age >= 18 (Eligible for vote).</h1>
+    <input type="number" id="ageInput" placeholder="Enter your age">
+    <button onclick="checkEligibility()">Check Eligibility</button>
+    <p id="eligibilityResult"></p>
+
+    <!-- 20.Demonstrate the difference between == and === operators. -->
+     <h1>20.Demonstrate the difference between == and === operators.</h1>
+     <input type="text" id="value1" placeholder="Enter first value">
+    <input type="text" id="value2" placeholder="Enter second value">
+    <button onclick="checkEquality()">Check Equality</button>
+
+    <p id="result20"></p>
+    <!-- 21.Create a program to check if a number is divisible by both 3 and 5. -->
+     <h1>21.Create a program to check if a number is divisible by both 3 and 5.</h1>
+     <input type="number" id="divisibleNum" placeholder="Enter a number">
+      <button onclick="checkDivisible()">Check</button>
+      <p id="result21"></p>
+      <hr>
+      <!-- 22.Use assignment operators (+=, -=) to modify values inside a loop. -->
+       <h1>22.Use assignment operators (+=, -=) to modify values inside a loop.</h1>
+       <button onclick="runAssignmentLoop()">Run Loop</button>
+       <p id="result22"></p>
+       <hr>
+    <!-- 23.Find the square and cube of a number using the ** operator. -->
+     <h1>23.Find the square and cube of a number using the ** operator.</h1>
+     <input type="number" id="powerNum" placeholder="Enter a number">
+      <button onclick="calculatePower()">Calculate</button>
+
+      <p id="result23"></p>
+      <hr>
+   <!-- 24.Check if a given year is a century year (ends with 00 and divisible by 400). -->
+    <h1>24.Check if a given year is a century year (ends with 00 and divisible by 400).</h1>
+    <input type="number" id="yearInput" placeholder="Enter a year">
+    <button onclick="checkCenturyYear()">Check</button>
+
+    <p id="result24"></p>
+    <hr>
+    <!-- 25.Write a program to check if a character is a vowel or consonant. -->
+     <h1>25.Write a program to check if a character is a vowel or consonant.</h1>
+     <input type="text" id="charInput" maxlength="1" placeholder="Enter a character">
+     <button onclick="checkVowelConsonant()">Check</button>
+
+     <p id="result25"></p>
+    <hr>
+    <!-- 26.Use if-else to check if a number is a multiple of 10. -->
+     <h1>26.Use if-else to check if a number is a multiple of 10.</h1>
+     <input type="number" id="multiple10Num" placeholder="Enter a number">
+      <button onclick="checkMultipleOf10()">Check</button>
+
+      <p id="result26"></p>
+      <hr>
+      <!-- 27.Compare two numbers and print the greater one. -->
+       <h1>27.Compare two numbers and print the greater one.</h1>
+       <input type="number" id="compareNum1" placeholder="Enter first number">
+        <input type="number" id="compareNum2" placeholder="Enter second number">
+         <button onclick="compareNumbers()">Compare</button>
+
+      <p id="result27"></p>
+      <hr>
+      <!-- 28.Use switch to build a simple calculator (+, -, *, /). -->
+       <h1>28.Use switch to build a simple calculator (+, -, *, /).</h1>
+       <input type="number" id="calc28_num1" placeholder="Enter first number">
+<input type="number" id="calc28_num2" placeholder="Enter second number">
+
+<select id="calc28_operator">
+    <option value="+">+</option>
+    <option value="-">-</option>
+    <option value="*">*</option>
+    <option value="/">/</option>
+</select>
+
+<button onclick="calculateSwitch()">Calculate</button>
+
+<p id="result28"></p>
+<hr>
+<!-- 29.Use ternary operator to determine if a number is negative or not. -->
+ <h1>29.Use ternary operator to determine if a number is negative or not.</h1>
+ <input type="number" id="ternaryNum" placeholder="Enter a number">
+<button onclick="checkNegative()">Check</button>
+
+<p id="result29"></p>
+<hr>
+<!-- 30.Create a program to categorize age: child (<13), teen (13–19), adult (20–59), senior (60+). -->
+<h1>30.Create a program to categorize age: child (&lt;13), teen (13–19), adult (20–59), senior (60+).</h1>
+
+<input type="number" id="age30" placeholder="Enter age">
+<button onclick="categorizeAge()">Check Category</button>
+
+<p id="result30"></p>
+<hr>
+<!-- 31.Check if a string is empty using if statement. -->
+<h1>31.Check if a string is empty using if statement.</h1>
+
+<input type="text" id="string31" placeholder="Enter a string">
+<button onclick="checkEmptyString()">Check</button>
+
+<p id="result31"></p>
+<hr>
+<!-- 32.Use switch to determine the number of days in a given month (by name). -->
+<h1>32.Use switch to determine the number of days in a given month (by name).</h1>
+
+<input type="text" id="month32" placeholder="Enter month name (e.g., January)">
+<button onclick="checkDaysInMonth()">Check Days</button>
+
+<p id="result32"></p>
+<hr>
+<!-- 33.Use if-else to check whether a triangle is valid (sum of 3 angles = 180). -->
+<h1>33.Use if-else to check whether a triangle is valid (sum of 3 angles = 180).</h1>
+
+<input type="number" id="angle1" placeholder="Enter angle 1">
+<input type="number" id="angle2" placeholder="Enter angle 2">
+<input type="number" id="angle3" placeholder="Enter angle 3">
+
+<button onclick="checkTriangle()">Check Triangle</button>
+
+<p id="result33"></p>
+<hr>
+<!-- 34.Print the first 10 multiples of 3 -->
+<h1>34.Print the first 10 multiples of 3</h1>
+
+<button onclick="printMultiplesOf3()">Print Multiples</button>
+
+<p id="result34"></p>
+<hr>
+<!-- 35.Create a countdown timer (from 10 to 1 using while loop) -->
+<h1>35.Create a countdown timer (from 10 to 1 using while loop)</h1>
+
+<button onclick="startCountdown()">Start Countdown</button>
+
+<p id="result35"></p>
+<hr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+        // 1. Add Two Numbers
+        function addNumbers() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            let sum = a + b;
+            document.getElementById("result1").innerText = "Result: " + sum;
+        }
+
+        // 2. Check Positive/Negative/Zero
+        function checkNumber() {
+            let num = Number(document.getElementById("numberInput").value);
+            let message = "";
+            if (num > 0) message = "The number is Positive";
+            else if (num < 0) message = "The number is Negative";
+            else message = "The number is Zero";
+            document.getElementById("result2").innerText = message;
+        }
+
+        // 3. Print Numbers 1 to 10
+        function printNumbers() {
+            let result = "";
+            for (let i = 1; i <= 10; i++) result += i + " ";
+            document.getElementById("output3").innerText = result;
+        }
+
+        // 4. Countdown from 5 to 1
+        function countDown() {
+            let i = 5;
+            let result = "";
+            while (i >= 1) {
+                result += i + " ";
+                i--;
+            }
+            document.getElementById("output4").innerText = result;
+        }
+
+        // 5. Car Object
+        function showCarDetails() {
+            let car = { model: "Toyota Corolla", year: 2022, color: "White" };
+            let details = `Model: ${car.model}\nYear: ${car.year}\nColor: ${car.color}`;
+            document.getElementById("carOutput").innerText = details;
+        }
+
+        // 6. Fruits Array
+        let fruits = ["Apple", "Banana", "Orange"];
+        function displayFruits() {
+            document.getElementById("output5").innerText = "Fruits: " + fruits.join(", ");
+        }
+        function addFruit() { fruits.push("Mango"); displayFruits(); }
+        function removeFruit() { fruits.pop(); displayFruits(); }
+        displayFruits();
+
+        // 7. Check Prime Number
+        function checkPrime() {
+            let number = Number(document.getElementById("primeNum").value);
+            let isPrime = true;
+            if (number <= 1) isPrime = false;
+            else {
+                for (let i = 2; i <= Math.sqrt(number); i++) {
+                    if (number % i === 0) { isPrime = false; break; }
+                }
+            }
+            document.getElementById("result6").innerText = isPrime ? number + " is Prime" : number + " is NOT Prime";
+        }
+
+        // 8. Factorial Calculator
+        function calculateFactorial() {
+            let number = Number(document.getElementById("factorialNum").value);
+            if (number < 0) {
+                document.getElementById("result7").innerText = "Factorial is not defined for negative numbers";
+                return;
+            }
+            let factorial = 1;
+            for (let i = 1; i <= number; i++) factorial *= i;
+            document.getElementById("result7").innerText = "Factorial of " + number + " is " + factorial;
+        }
+        // 9 task
+      function findLargest() {
+    let numbers = [12, 45, 7, 89, 23, 56];
+    let largest = Math.max(...numbers);
+    document.getElementById("output9").innerText =
+        "Array: " + numbers.join(", ") + "\nLargest Number: " + largest;
+}
+
+// task 10
+function showNestedObject() {
+            // Creating nested object
+            let person = {
+                name: "John Doe",
+                age: 30,
+                address: {
+                    street: "123 Main St",
+                    city: "New York",
+                    country: "USA"
+                },
+                hobbies: ["Reading", "Traveling", "Cooking"]
+            };
+
+            // Access inner values
+            let details = 
+                "Name: " + person.name + "\n" +
+                "Age: " + person.age + "\n" +
+                "Street: " + person.address.street + "\n" +
+                "City: " + person.address.city + "\n" +
+                "Country: " + person.address.country + "\n" +
+                "Hobbies: " + person.hobbies.join(", ");
+
+            document.getElementById("output10").innerText = details;
+        }
+        // output 11
+         function showDay() {
+            let num = Number(document.getElementById("dayNumber").value);
+            let day = "";
+
+            switch (num) {
+                case 1:
+                    day = "Sunday";
+                    break;
+                case 2:
+                    day = "Monday";
+                    break;
+                case 3:
+                    day = "Tuesday";
+                    break;
+                case 4:
+                    day = "Wednesday";
+                    break;
+                case 5:
+                    day = "Thursday";
+                    break;
+                case 6:
+                    day = "Friday";
+                    break;
+                case 7:
+                    day = "Saturday";
+                    break;
+                default:
+                    day = "Invalid input! Please enter a number between 1 and 7.";
+            }
+
+            document.getElementById("output11").innerText = day;
+        }
+        // task 12
+        function rollDice() {
+            // Generate random number 1 to 6
+            let dice = Math.floor(Math.random() * 6) + 1;
+
+            document.getElementById("diceOutput").innerText = 
+                "You rolled a: " + dice;
+        }
+        // task 13
+        function reverseString() {
+            let str = document.getElementById("inputString").value;
+            let reversed = str.split("").reverse().join("");
+            document.getElementById("output13").innerText = 
+                "Reversed String: " + reversed;
+        }
+        // task 14
+        let count = 0;
+
+        function increment() {
+            count++; // Increment by 1
+            document.getElementById("counter").innerText = count;
+        }
+
+        function decrement() {
+            count--; // Decrement by 1
+            document.getElementById("counter").innerText = count;
+        }
+        // task 15
+        function swapNumbers() {
+            let a = Number(document.getElementById("numA").value);
+            let b = Number(document.getElementById("numB").value);
+
+            // Display original values
+            let result = "Before Swap: a = " + a + ", b = " + b + "<br>";
+
+            // Swap using a third variable
+            let temp = a;
+            a = b;
+            b = temp;
+
+            result += "After Swap: a = " + a + ", b = " + b;
+            document.getElementById("output15").innerHTML = result;
+        }
+        // task 16
+       function findLargest16() {
+    let a = Number(document.getElementById("num16_1").value);
+    let b = Number(document.getElementById("num16_2").value);
+    let c = Number(document.getElementById("num16_3").value);
+    let largest;
+
+    if (a >= b && a >= c) largest = a;
+    else if (b >= a && b >= c) largest = b;
+    else largest = c;
+
+    document.getElementById("output16").innerText =
+        "The largest number is: " + largest;
+}
+// task 17
+function calculate() {
+    let a = Number(document.getElementById("nnum1").value);
+    let b = Number(document.getElementById("nnum2").value);
+    let op = document.getElementById("calcOperator").value;
+    let result;
+
+    if (op === "+") result = a + b;
+    else if (op === "-") result = a - b;
+    else if (op === "*") result = a * b;
+    else if (op === "/") result = b === 0 ? "Error: Division by zero!" : a / b;
+    else if (op === "%") result = a % b;
+    else result = "Invalid operator!";
+
+    document.getElementById("calcResult").innerText = "Result: " + result;
+}
+
+// task 18
+function checkEvenOdd() {
+            let num = Number(document.getElementById("evenOddNum").value);
+            let result = (num % 2 === 0) ? "Even" : "Odd";
+            document.getElementById("evenOddResult").innerText = 
+                `The number ${num} is ${result}.`;
+        }
+
+        // task 19
+        function checkEligibility() {
+            let age = Number(document.getElementById("ageInput").value);
+            // Using ternary operator
+            let result = (age >= 18) ? "Eligible to vote" : "Not eligible to vote";
+            document.getElementById("eligibilityResult").innerText = result;
+        }
+        // task 20
+        function checkEquality() {
+            let val1 = document.getElementById("value1").value;
+            let val2 = document.getElementById("value2").value;
+
+            // Using == (loose equality)
+            let looseEquality = (val1 == val2) ? "true" : "false";
+
+            // Using === (strict equality)
+            let strictEquality = (val1 === val2) ? "true" : "false";
+
+            document.getElementById("result20").innerHTML =
+                `Using == : ${looseEquality} <br>Using === : ${strictEquality} <br><br>
+                Explanation: "==" checks value only (type coercion occurs), while "===" checks both value and type.`;
+        }
+        // task 21
+        function checkDivisible() {
+    let num = Number(document.getElementById("divisibleNum").value);
+    let message;
+
+    if (num % 3 === 0 && num % 5 === 0) {
+        message = num + " is divisible by both 3 and 5.";
+    } else {
+        message = num + " is NOT divisible by both 3 and 5.";
+    }
+
+    document.getElementById("result21").innerText = message;
+}
+// task 22
+// task 22
+function runAssignmentLoop() {
+    let value = 10;
+    let output = "Initial Value: " + value + "<br><br>";
+
+    // Using += inside loop
+    for (let i = 1; i <= 3; i++) {
+        value += 5;
+        output += "After += 5 (Loop " + i + "): " + value + "<br>";
+    }
+
+    output += "<br>";
+
+    // Using -= inside loop
+    for (let i = 1; i <= 3; i++) {
+        value -= 3;
+        output += "After -= 3 (Loop " + i + "): " + value + "<br>";
+    }
+
+    document.getElementById("result22").innerHTML = output;
+}
+// task 23
+function calculatePower() {
+    let num = Number(document.getElementById("powerNum").value);
+
+    let square = num ** 2; // square using **
+    let cube = num ** 3;   // cube using **
+
+    document.getElementById("result23").innerHTML =
+        "Number: " + num + "<br>" +
+        "Square: " + square + "<br>" +
+        "Cube: " + cube;
+}
+// task 24
+function checkCenturyYear() {
+    let year = Number(document.getElementById("yearInput").value);
+    let message;
+
+    if (year % 100 === 0 && year % 400 === 0) {
+        message = year + " is a Century Year.";
+    } else {
+        message = year + " is NOT a Century Year.";
+    }
+
+    document.getElementById("result24").innerText = message;
+}
+// task 25
+function checkVowelConsonant() {
+    let char = document.getElementById("charInput").value.toLowerCase();
+    let vowels = ["a", "e", "i", "o", "u"];
+    let message;
+
+    if (char === "") {
+        message = "Please enter a character.";
+    } else if (!isNaN(char)) {
+        message = "Please enter an alphabet only.";
+    } else if (vowels.includes(char)) {
+        message = char + " is a Vowel.";
+    } else {
+        message = char + " is a Consonant.";
+    }
+
+    document.getElementById("result25").innerText = message;
+}
+// task 26
+function checkMultipleOf10() {
+    let num = Number(document.getElementById("multiple10Num").value);
+    let message;
+
+    if (num % 10 === 0) {
+        message = num + " is a multiple of 10.";
+    } else {
+        message = num + " is NOT a multiple of 10.";
+    }
+
+    document.getElementById("result26").innerText = message;
+}
+// task 27
+// task 27
+function compareNumbers() {
+    let a = Number(document.getElementById("compareNum1").value);
+    let b = Number(document.getElementById("compareNum2").value);
+    let message;
+
+    if (a > b) {
+        message = a + " is greater than " + b;
+    } else if (b > a) {
+        message = b + " is greater than " + a;
+    } else {
+        message = "Both numbers are equal.";
+    }
+
+    document.getElementById("result27").innerText = message;
+}
+// task 28
+function calculateSwitch() {
+    let a = Number(document.getElementById("calc28_num1").value);
+    let b = Number(document.getElementById("calc28_num2").value);
+    let operator = document.getElementById("calc28_operator").value;
+    let result;
+
+    switch (operator) {
+        case "+":
+            result = a + b;
+            break;
+        case "-":
+            result = a - b;
+            break;
+        case "*":
+            result = a * b;
+            break;
+        case "/":
+            result = (b === 0) ? "Error: Division by zero!" : a / b;
+            break;
+        default:
+            result = "Invalid operator";
+    }
+
+    document.getElementById("result28").innerText = "Result: " + result;
+}
+// task 29
+function checkNegative() {
+    let num = Number(document.getElementById("ternaryNum").value);
+
+    let result = (num < 0) ? 
+        num + " is a Negative number." : 
+        num + " is NOT a Negative number.";
+
+    document.getElementById("result29").innerText = result;
+}
+// task 30
+function categorizeAge() {
+    let age = Number(document.getElementById("age30").value);
+    let category;
+
+    if (age < 0) {
+        category = "Please enter a valid age.";
+    } else if (age < 13) {
+        category = "Child";
+    } else if (age >= 13 && age <= 19) {
+        category = "Teen";
+    } else if (age >= 20 && age <= 59) {
+        category = "Adult";
+    } else {
+        category = "Senior";
+    }
+
+    document.getElementById("result30").innerText = 
+        "Age Category: " + category;
+}
+// task 31
+function checkEmptyString() {
+    let str = document.getElementById("string31").value;
+    let message;
+
+    if (str === "") {
+        message = "The string is empty.";
+    } else {
+        message = "The string is NOT empty.";
+    }
+
+    document.getElementById("result31").innerText = message;
+}
+// task 32
+function checkDaysInMonth() {
+    let month = document.getElementById("month32").value.toLowerCase();
+    let days;
+
+    switch (month) {
+        case "january":
+        case "march":
+        case "may":
+        case "july":
+        case "august":
+        case "october":
+        case "december":
+            days = "31 days";
+            break;
+
+        case "april":
+        case "june":
+        case "september":
+        case "november":
+            days = "30 days";
+            break;
+
+        case "february":
+            days = "28 or 29 days";
+            break;
+
+        default:
+            days = "Invalid month name. Please enter a valid month.";
+    }
+
+    document.getElementById("result32").innerText =
+        "Month: " + month.charAt(0).toUpperCase() + month.slice(1) +
+        " → " + days;
+}
+// task 33
+function checkTriangle() {
+    let a = Number(document.getElementById("angle1").value);
+    let b = Number(document.getElementById("angle2").value);
+    let c = Number(document.getElementById("angle3").value);
+    let message;
+
+    if (a > 0 && b > 0 && c > 0 && (a + b + c === 180)) {
+        message = "The triangle is VALID.";
+    } else {
+        message = "The triangle is NOT valid.";
+    }
+
+    document.getElementById("result33").innerText = message;
+}
+// // task 34
+function printMultiplesOf3() {
+    let output = "";
+
+    for (let i = 1; i <= 10; i++) {
+        output += (3 * i) + " ";
+    }
+
+    document.getElementById("result34").innerText =
+        "First 10 multiples of 3: " + output;
+}
+// task 35
+function startCountdown() {
+    let count = 10;
+    let output = "";
+
+    while (count >= 1) {
+        output += count + " ";
+        count--;
+    }
+
+    document.getElementById("result35").innerText =
+        "Countdown: " + output;
+}
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+
+</body>
+</html>
